@@ -1,0 +1,14 @@
+{
+  "_설명": "install 이 마켓을 등록하고 플러그인을 설치한다(이미 있으면 건너뜀). ax-kit 은 내 로컬 폴더 마켓이라 여기 없음: clone 뒤 `claude plugin marketplace add <폴더>` → `claude plugin install ax-kit@ax-kit`",
+  "marketplaces": [
+    "https://github.com/fivetaku/gptaku_plugins.git"
+  ],
+  "plugins": [
+    "frontend-design@claude-plugins-official",
+    "insane-design@gptaku-plugins",
+    "insane-research@gptaku-plugins",
+    "insane-review@gptaku-plugins",
+    "insane-search@gptaku-plugins",
+    "kkirikkiri@gptaku-plugins"
+  ]
+}

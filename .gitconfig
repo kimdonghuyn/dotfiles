@@ -1,0 +1,17 @@
+[user]
+	name = kimdonghuyn
+	email = say3356@naver.com
+[core]
+	excludesfile = /Users/kim/.gitignore_global
+	autocrlf = input
+[difftool "sourcetree"]
+	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
+	path = 
+[mergetool "sourcetree"]
+	cmd = /Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
+	trustExitCode = true
+[commit]
+	template = /Users/kim/.stCommitMsg
+# 이 PC 전용(회사 계정 전환, 원격 로그인 등)은 ~/.gitconfig.local 에. 저장소에 올라가지 않는다.
+[include]
+	path = ~/.gitconfig.local
